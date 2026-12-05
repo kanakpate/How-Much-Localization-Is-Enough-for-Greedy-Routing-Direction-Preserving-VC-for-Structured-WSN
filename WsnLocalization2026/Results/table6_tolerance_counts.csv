@@ -1,0 +1,4 @@
+n_nodes,matched_seeds,mae_better,mae_unchanged,mae_worse,dir_better,dir_unchanged,dir_worse,rmse_better,rmse_unchanged,rmse_worse,delta_mae_min,delta_mae_max
+100,20,4,13,3,0,16,4,4,13,3,-4.319624948813569,0.20515234813449013
+250,20,2,17,1,0,20,0,1,17,2,-0.021736496481248757,0.047749401917895895
+500,20,9,9,2,0,20,0,6,9,5,-0.03787062658161888,0.011787574639809506

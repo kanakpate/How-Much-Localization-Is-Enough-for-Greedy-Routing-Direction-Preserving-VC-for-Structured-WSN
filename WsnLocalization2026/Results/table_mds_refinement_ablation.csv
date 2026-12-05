@@ -1,0 +1,4 @@
+n_nodes,matched_seeds,median_delta_mae_deg,median_delta_dir_corr_pp,median_delta_rmse_px
+100,20,0.0,0.0,0.0
+250,20,0.0,0.0,0.0
+500,20,0.0,0.0,0.0

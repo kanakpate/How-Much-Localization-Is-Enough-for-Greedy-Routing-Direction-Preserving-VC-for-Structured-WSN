@@ -1,0 +1,6 @@
+caption,N,Density (1/px²),Min Tx %,Range-cost proxy,Soft success,Mean degree
+Table 3. Lowest tested Tx satisfying mean stored degree ≥8 and full connectivity for k=10.,50,7.81e-05,20,0.0179,100%,8.76
+Table 3. Lowest tested Tx satisfying mean stored degree ≥8 and full connectivity for k=10.,100,1.56e-04,15,0.0087,60%,9.33
+Table 3. Lowest tested Tx satisfying mean stored degree ≥8 and full connectivity for k=10.,150,2.34e-04,10,0.0032,40%,8.12
+Table 3. Lowest tested Tx satisfying mean stored degree ≥8 and full connectivity for k=10.,200,3.13e-04,10,0.0032,20%,9.52
+Table 3. Lowest tested Tx satisfying mean stored degree ≥8 and full connectivity for k=10.,300,4.69e-04,8,0.0018,20%,9.52

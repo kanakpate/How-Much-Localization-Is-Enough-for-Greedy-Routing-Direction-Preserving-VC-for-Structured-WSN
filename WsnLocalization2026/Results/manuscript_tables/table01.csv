@@ -1,0 +1,6 @@
+caption,Approach,Absolute anchors,Physical ranging,Routing-oriented,Role in this study
+Table 1. Positioning of the present study relative to common WSN localization and routing paradigms.,Range-based,Usually,Yes,Usually no,Background
+Table 1. Positioning of the present study relative to common WSN localization and routing paradigms.,Range-free / DV-Hop,Usually,No,Partial,Background
+Table 1. Positioning of the present study relative to common WSN localization and routing paradigms.,MDS relative maps,No / optional,Often,Usually no,Primary geometric baseline
+Table 1. Positioning of the present study relative to common WSN localization and routing paradigms.,Virtual coordinates,No,No,Yes,Routing precedent
+Table 1. Positioning of the present study relative to common WSN localization and routing paradigms.,This work,No absolute frame,Planned expected distances,Yes,Task-oriented evaluation

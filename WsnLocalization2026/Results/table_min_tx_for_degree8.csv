@@ -1,0 +1,16 @@
+n_nodes,k_neighbors,target_degree,min_tx_pct,range_cost_proxy,converge_rate,rmse_avg,note
+50,6,8.0,,,,,no feasible tx in matrix
+50,10,8.0,20.0,0.017889,1.0,247.208,lowest feasible Tx satisfying graph criterion
+50,12,8.0,20.0,0.017889,0.8,245.393,lowest feasible Tx satisfying graph criterion
+100,6,8.0,,,,,no feasible tx in matrix
+100,10,8.0,15.0,0.008714,0.6,116.065,lowest feasible Tx satisfying graph criterion
+100,12,8.0,15.0,0.008714,1.0,112.951,lowest feasible Tx satisfying graph criterion
+150,6,8.0,,,,,no feasible tx in matrix
+150,10,8.0,10.0,0.003162,0.2,191.178,lowest feasible Tx satisfying graph criterion
+150,12,8.0,10.0,0.003162,0.2,178.758,lowest feasible Tx satisfying graph criterion
+200,6,8.0,,,,,no feasible tx in matrix
+200,10,8.0,10.0,0.003162,0.0,214.382,lowest feasible Tx satisfying graph criterion
+200,12,8.0,10.0,0.003162,0.6,179.074,lowest feasible Tx satisfying graph criterion
+300,6,8.0,,,,,no feasible tx in matrix
+300,10,8.0,8.0,0.00181,0.0,307.751,lowest feasible Tx satisfying graph criterion
+300,12,8.0,8.0,0.00181,0.0,335.68,lowest feasible Tx satisfying graph criterion

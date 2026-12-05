@@ -1,0 +1,4 @@
+caption,N,Matched seeds,Median ΔMAE (°),Median ΔDir. corr. (pp),Median ΔRMSE (px)
+Table 6. Paired ablation results: MDS+refinement minus MDS-only. Reported values are medians over 20 matched seeds.,100,20,-0.00,0.00,0.00
+Table 6. Paired ablation results: MDS+refinement minus MDS-only. Reported values are medians over 20 matched seeds.,250,20,-0.00,0.00,-0.00
+Table 6. Paired ablation results: MDS+refinement minus MDS-only. Reported values are medians over 20 matched seeds.,500,20,-0.00,0.00,0.00

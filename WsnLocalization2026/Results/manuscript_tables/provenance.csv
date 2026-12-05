@@ -1,0 +1,14 @@
+artifact,source_file,derivation
+table01.csv,fixed manuscript taxonomy,Non-experimental categorical positioning table; no measured numerical claims.
+table02.csv,param_matrix.csv,Unique factor values read directly from the generated parameter matrix.
+table03.csv,table_min_tx_for_degree8_soft.csv; param_matrix.csv,k=10 selected rows; density=N/(canvas_w*canvas_h); all other values read from generated soft-criterion table.
+table04.csv,table_min_tx_for_degree8_soft.csv,Pivot of generated minimum-Tx rows by node count and neighbour cap.
+table05.csv,topology_quality_summary.csv,"Rows N=250,500,750,1000,1500,2000; display formatting only."
+table06.csv,mds_refinement_ablation_raw.csv,Medians recomputed directly from the 60-row matched raw ablation file.
+table07.csv,routing_summary.csv,Cases A-C read from generated angular-routing summary.
+table07.csv,routing_baselines_summary.csv,Cases D-F read from generated baseline-routing summary.
+table08.csv,routing_noise_summary.csv,0-30% rows read from generated primary noise summary.
+table08.csv,routing_noise_extended_summary.csv,40-100% rows read from generated supplemental noise summary.
+table09.csv,routing_voids_summary.csv,All displayed values read directly from generated central-void summary using standard 3-decimal formatting.
+table10.csv,routing_multivoid_summary.csv,PDR pivot by generated obstacle layout and routing case.
+prose_statistics.csv,multiple generated raw/summary/bootstrap CSVs; see source_file column,All numerical prose statistics recomputed/read from generated data; no hard-coded manuscript result values.

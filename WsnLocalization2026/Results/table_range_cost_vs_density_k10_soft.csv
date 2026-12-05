@@ -1,0 +1,6 @@
+n_nodes,k_neighbors,target_degree,min_tx_pct,range_cost_proxy,soft_converge_rate,rmse_avg,mean_degree_avg,note,density
+50,10,8.0,20.0,0.017889,1.0,247.208,8.76,lowest feasible Tx satisfying graph criterion,7.8125e-05
+100,10,8.0,15.0,0.008714,0.6,116.065,9.33,lowest feasible Tx satisfying graph criterion,0.00015625
+150,10,8.0,10.0,0.003162,0.4,191.178,8.124,lowest feasible Tx satisfying graph criterion,0.000234375
+200,10,8.0,10.0,0.003162,0.2,214.382,9.52,lowest feasible Tx satisfying graph criterion,0.0003125
+300,10,8.0,8.0,0.00181,0.2,307.751,9.524,lowest feasible Tx satisfying graph criterion,0.00046875

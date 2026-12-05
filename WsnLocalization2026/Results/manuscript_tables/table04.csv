@@ -1,0 +1,6 @@
+caption,N,k=6 Min Tx %,k=10 Min Tx %,k=12 Min Tx %
+"Table 4. Sensitivity of the minimum tested Tx to stored-neighbour cap k for a target mean degree of at least eight. For k=6, the target is unreachable because the stored-neighbour degree cannot exceed the imposed cap.",50,—,20,20
+"Table 4. Sensitivity of the minimum tested Tx to stored-neighbour cap k for a target mean degree of at least eight. For k=6, the target is unreachable because the stored-neighbour degree cannot exceed the imposed cap.",100,—,15,15
+"Table 4. Sensitivity of the minimum tested Tx to stored-neighbour cap k for a target mean degree of at least eight. For k=6, the target is unreachable because the stored-neighbour degree cannot exceed the imposed cap.",150,—,10,10
+"Table 4. Sensitivity of the minimum tested Tx to stored-neighbour cap k for a target mean degree of at least eight. For k=6, the target is unreachable because the stored-neighbour degree cannot exceed the imposed cap.",200,—,10,10
+"Table 4. Sensitivity of the minimum tested Tx to stored-neighbour cap k for a target mean degree of at least eight. For k=6, the target is unreachable because the stored-neighbour degree cannot exceed the imposed cap.",300,—,8,8

@@ -1,0 +1,4 @@
+caption,Obstacle layout,Reference PDR,MDS-only PDR,MDS+refinement PDR
+"Table 10. Supplemental paired obstacle layouts (N=250, 5 seeds, 100 connected pairs/seed).",Central-wide,0.674,1.000,0.964
+"Table 10. Supplemental paired obstacle layouts (N=250, 5 seeds, 100 connected pairs/seed).",Left-offset,0.884,0.992,0.992
+"Table 10. Supplemental paired obstacle layouts (N=250, 5 seeds, 100 connected pairs/seed).",Two voids,0.808,0.936,0.932

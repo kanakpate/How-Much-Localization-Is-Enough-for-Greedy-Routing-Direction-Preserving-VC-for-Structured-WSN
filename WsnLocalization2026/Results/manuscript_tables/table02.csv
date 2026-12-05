@@ -1,0 +1,5 @@
+caption,Factor,Values,Role
+Table 2. Density-versus-transmission-range experiment matrix.,N,"50, 100, 150, 200, 300",Density on fixed area
+Table 2. Density-versus-transmission-range experiment matrix.,Tx (% diagonal),"5, 8, 10, 12, 15, 20, 25, 30",Transmission-range proxy
+Table 2. Density-versus-transmission-range experiment matrix.,k,"6, 10, 12",Stored-neighbour cap
+Table 2. Density-versus-transmission-range experiment matrix.,Seeds,0–4,5 repetitions

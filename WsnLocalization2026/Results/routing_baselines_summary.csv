@@ -1,0 +1,4 @@
+case,n_seeds,n_pairs,pdr,pdr_std,mean_hops_delivered,mean_stretch_delivered,greedy_failure_rate,loop_rate,dead_end_rate,hop_limit_rate,disconnected_rate
+D_reference_distance_progress,20,10000.0,1.0,0.0,3.8924,1.0035407142857142,0.0,0.0,0.0,0.0,0.0
+E_mds_distance_progress,20,10000.0,1.0,0.0,3.8956000000000004,1.0043519047619047,0.0,0.0,0.0,0.0,0.0
+F_vcap_style_pure_greedy,20,10000.0,0.2065,0.02400767421164807,3.844371070917048,1.0633240251262828,0.7935000000000001,0.0,0.7935000000000001,0.0,0.0

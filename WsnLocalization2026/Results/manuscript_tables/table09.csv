@@ -1,0 +1,4 @@
+caption,Case,PDR,Failure rate,Loop rate,Hop stretch,Decision agreement
+"Table 9. Greedy routing with a central communication void (N=250, 10 seeds, 300 pairs/seed).",Reference,0.917,0.083,0.083,1.246,—
+"Table 9. Greedy routing with a central communication void (N=250, 10 seeds, 300 pairs/seed).",MDS-only,0.999,0.001,0.001,1.214,0.493
+"Table 9. Greedy routing with a central communication void (N=250, 10 seeds, 300 pairs/seed).",MDS+refinement,0.997,0.003,0.003,1.225,0.473

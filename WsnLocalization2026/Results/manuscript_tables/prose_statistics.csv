@@ -1,0 +1,45 @@
+section,item,case,value,notes,source_file
+5.2,mean edge-direction MAE at N=250,topology,2.914 deg,seed mean; n=20,topology_quality_raw.csv
+5.2,MAE bootstrap 95% CI,N=250,"[2.806, 3.031] deg","10,000 seed-level percentile bootstrap resamples; RNG seed 0",topology_quality_raw.csv
+5.2,mean directional correctness,N=250,94.4%,seed mean; n=20,topology_quality_raw.csv
+5.2,directional-correctness bootstrap 95% CI,N=250,"[93.7%, 95.1%]","10,000 seed-level percentile bootstrap resamples; RNG seed 0",topology_quality_raw.csv
+5.3,tolerance,ablation,1e-09,absolute; smaller/equal-magnitude differences counted as unchanged,mds_refinement_ablation_summary.csv
+5.3,delta MAE range,N=100,"[-4.320, 0.205] deg",refined minus MDS-only,mds_refinement_ablation_summary.csv
+5.3,MAE better/unchanged/worse,N=100,4/13/3,of 20 matched seeds,mds_refinement_ablation_summary.csv
+5.3,RMSE better/unchanged/worse,N=100,4/13/3,of 20 matched seeds,mds_refinement_ablation_summary.csv
+5.3,directional correctness unchanged/worse,N=100,16/4,unchanged / worse,mds_refinement_ablation_summary.csv
+5.3,delta MAE range,N=250,"[-0.022, 0.048] deg",refined minus MDS-only,mds_refinement_ablation_summary.csv
+5.3,MAE better/unchanged/worse,N=250,2/17/1,of 20 matched seeds,mds_refinement_ablation_summary.csv
+5.3,RMSE better/unchanged/worse,N=250,1/17/2,of 20 matched seeds,mds_refinement_ablation_summary.csv
+5.3,directional correctness unchanged/worse,N=250,20/0,unchanged / worse,mds_refinement_ablation_summary.csv
+5.3,delta MAE range,N=500,"[-0.038, 0.012] deg",refined minus MDS-only,mds_refinement_ablation_summary.csv
+5.3,MAE better/unchanged/worse,N=500,9/9/2,of 20 matched seeds,mds_refinement_ablation_summary.csv
+5.3,RMSE better/unchanged/worse,N=500,6/9/5,of 20 matched seeds,mds_refinement_ablation_summary.csv
+5.3,directional correctness unchanged/worse,N=500,20/0,unchanged / worse,mds_refinement_ablation_summary.csv
+5.3,trajectory median mean violation,N=250,0.000000,maximum of checkpoint medians; zero means every reported checkpoint median is zero,refinement_trajectory_summary.csv
+5.3,trajectory maximum transient mean violation,N=250,0.008041,maximum across seeds/checkpoints,refinement_trajectory_summary.csv
+5.3,trajectory maximum cumulative effective updates,N=250,11,maximum across seeds/checkpoints,refinement_trajectory_summary.csv
+5.4,hop-stretch bootstrap 95% CI,A reference,"[1.143, 1.150]",seed-level; n=20,routing_bootstrap_ci.csv
+5.4,hop-stretch bootstrap 95% CI,B MDS-only,"[1.139, 1.148]",seed-level; n=20,routing_bootstrap_ci.csv
+5.4,hop-stretch bootstrap 95% CI,C MDS+refinement,"[1.139, 1.148]",seed-level; n=20,routing_bootstrap_ci.csv
+5.4,next-hop agreement bootstrap 95% CI,B MDS-only,"0.895; 95% CI [0.891, 0.898]",seed-level; n=20,routing_bootstrap_ci.csv
+5.4,distance-progress stretch bootstrap 95% CI,D reference,"[1.003, 1.004]",seed-level; n=20,routing_bootstrap_ci.csv
+5.4,distance-progress stretch bootstrap 95% CI,E MDS,"[1.004, 1.005]",seed-level; n=20,routing_bootstrap_ci.csv
+5.4,VCap-style PDR bootstrap 95% CI,F,"[0.196, 0.217]",seed-level; n=20,routing_bootstrap_ci.csv
+5.4,VCap-style stretch bootstrap 95% CI,F,"[1.056, 1.071]",seed-level; n=20,routing_bootstrap_ci.csv
+5.6,central-void PDR bootstrap 95% CI,reference,"[0.897, 0.934]",seed-level; n=10,routing_bootstrap_ci.csv
+5.6,central-void PDR bootstrap 95% CI,MDS-only,"[0.998, 1.000]",seed-level; n=10,routing_bootstrap_ci.csv
+5.6,central-void PDR bootstrap 95% CI,MDS+refinement,"[0.995, 0.999]",seed-level; n=10,routing_bootstrap_ci.csv
+5.6,central-void stretch bootstrap 95% CI,reference,"[1.233, 1.261]",seed-level; n=10,routing_bootstrap_ci.csv
+5.6,central-void stretch bootstrap 95% CI,MDS-only,"[1.199, 1.226]",seed-level; n=10,routing_bootstrap_ci.csv
+5.6,central-void stretch bootstrap 95% CI,MDS+refinement,"[1.206, 1.242]",seed-level; n=10,routing_bootstrap_ci.csv
+5.4,VCap-style PDR,F,0.207,generated point estimate,routing_baselines_summary.csv
+5.4,VCap-style mean hops,F,3.844,delivered routes,routing_baselines_summary.csv
+5.4,VCap-style stretch among delivered,F,1.063,delivered routes,routing_baselines_summary.csv
+5.4,VCap-style failure rate,F,0.794,loop rate 0.000,routing_baselines_summary.csv
+5.5,supplemental zero-noise stretch,5 seeds,1.1405,5% inflation limit 1.1976,routing_noise_extended_summary.csv
+5.5,acceptance rule,supplemental noise,PDR >= 0.99 and stretch <= 1.1976,limit is 1.05 × generated supplemental zero-noise stretch,routing_noise_extended_summary.csv
+5.5,supplemental noise result,40%,PDR=1.000; stretch=1.182; SD=0.017; accepted=True,generated supplemental campaign,routing_noise_extended_summary.csv
+5.5,supplemental noise result,50%,PDR=0.998; stretch=1.211; SD=0.014; accepted=False,generated supplemental campaign,routing_noise_extended_summary.csv
+5.5,supplemental noise result,75%,PDR=0.950; stretch=1.292; SD=0.027; accepted=False,generated supplemental campaign,routing_noise_extended_summary.csv
+5.5,supplemental noise result,100%,PDR=0.823; stretch=1.353; SD=0.020; accepted=False,generated supplemental campaign,routing_noise_extended_summary.csv
